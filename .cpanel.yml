@@ -1,0 +1,7 @@
+
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/uroomcom/public_html
+    - /bin/mkdir -p "$DEPLOYPATH/resources/views"
+    - /bin/cp -f resources/views/frontend/index.blade.php "$DEPLOYPATH/resources/views/frontend/index.blade.php"
