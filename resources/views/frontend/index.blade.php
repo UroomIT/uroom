@@ -100,7 +100,7 @@
         <div class="col-md-4">
           <div class="d-flex bg-primary bg-opacity-10 p-4 rounded-3"><span class="display-3 lh-1 text-primary"><i class="bi-hand-thumbs-up"></i></span>
             <div class="col ps-4">
-              <h5 class="mb-2">Promise of Satisfaction</h5>
+              <h5 class="mb-2">Promise of Satisfaction (Local Deployment Test)</h5>
               <p class="m-0">Your satisfaction is our top priority. </p>
             </div>
           </div>
