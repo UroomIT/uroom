@@ -93,7 +93,7 @@
           <div class="d-flex bg-primary bg-opacity-10 p-4 rounded-3"><span class="display-3 lh-1 text-primary"><i class="bi-award"></i></span>
             <div class="col ps-4">
               <h5 class="mb-2">Comfortable Quality</h5>
-              <p class="m-0">Quality is at the heart of everything we do.</p>
+              <p class="m-0">Quality is at the heart of everything we do(Deployment).</p>
             </div>
           </div>
         </div>
